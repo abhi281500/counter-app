@@ -1,0 +1,22 @@
+button{
+    display: flex;
+    height: 50px;
+    width: 50px;
+    margin: 50px;
+    color: white;
+    background-color: hotpink;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+#counter{
+    display: flex;
+    height: 50px;
+    width: 50px;
+    margin: 50px;
+    color: white;
+    background-color: indigo;
+    justify-content: center;
+    align-items: center;
+}
